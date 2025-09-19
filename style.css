@@ -1,0 +1,60 @@
+.logo{
+    width: 100px;
+    height: 50px;
+}
+.logo img{
+    width: 100%;
+    height: 100%;
+}
+.bg-color{
+    background-color: black;
+}
+
+
+
+.card-link{         /*setting fixed width and height for the card size*/
+    width: 300px;
+    height: 350px;
+    transition: all 0.7s ease;
+}
+
+.image-container{     /* fixing image area of the whole card */
+    width: 100%;      /* can be px or % but they don't work without image-container img style*/
+    height: 55%;
+}
+.image-container img {   /* fixing the <img> size bec fixing the frame size doesn’t mean that the image will obey this frame */
+    width: 100%;      
+    height: 100%;        
+    object-fit: contain;  /*to resize an image/video inside its box when the box’s width/height ratio doesn’t match the image’s natural ratio.*/ 
+} 
+
+.card-link:hover{
+    transform: translateY(-15px);
+}
+.card-body p{
+    color: rgb(35, 34, 34);
+    transition: all 0.5s ease;
+}
+.card-body p:hover{
+    color: darkblue;
+}
+
+#ro{
+    animation-name: animate;
+    animation-duration: 1s;
+    animation-iteration-count: 1;
+}
+
+@keyframes animate {
+    0%{
+        opacity: 0;                     
+        transform: translateY(30px);  
+    }
+    50%{
+        opacity: 0.8;
+    }
+    100%{
+        opacity: 1;                   
+        transform: translateY(0);  
+    }
+}
